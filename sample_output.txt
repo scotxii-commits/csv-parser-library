@@ -1,0 +1,5 @@
+Parsed 3 records from sample.csv:
+  name=Smith, John | city=Amman | note=Said "hello" twice
+  name=Multi
+Line | city=Irbid | note=comma, inside
+  name=Plain | city=Zarqa | note=
